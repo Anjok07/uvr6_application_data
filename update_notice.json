@@ -1,5 +1,5 @@
 {
-  "windows": {"version": "v6.0.0"},
+  "windows": {"version": "v6.0.1", "page": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.1", "message": ""},
   "mac": {"version": "v6.0.0"},
   "linux": {"version": "v6.0.0"}
 }
