@@ -1,0 +1,121 @@
+----------------------------------------------------------------------------------------------
+Welcome to Ultimate Vocal Remover 6!
+
+Thank you for using UVR6, and for every report, test and kind message along the way.
+----------------------------------------------------------------------------------------------
+Join the official Audio Separation Community on Discord!
+
+Invite Link: https://discord.gg/KJ7jfPa5Qp
+----------------------------------------------------------------------------------------------
+
+Most Recent Changes:
+
+v6.0.1:
+~ Fixed a crash in AutoMashup and Key & Tempo Match on some computers.
+~ Fixed blue lines that could stay behind in the model list at 125% display scale.
+~ UVR6 now tells you when an update is out, and Settings has a Check for Updates button.
+~ Added Save Logs for Support on the General page of Settings. It saves one zip file with
+everything needed to look into a problem. Nothing is sent by UVR.
+~ If UVR closed from a crash, it asks once at the next start whether to save a report.
+~ The question when you press Stop can be turned off in Settings.
+
+v6.0.0:
+~ The first release of UVR6 for Windows, rebuilt from the ground up.
+
+Found a problem?
+
+~ Open Settings, go to General and press Save Logs for Support.
+~ Attach the zip file to a GitHub issue or send it on Discord.
+~ Link: https://github.com/Anjok07/ultimatevocalremovergui/issues
+
+Resources & Additional Credits:
+
+----------------------------------------------------------------------------------------------
+Name:
+ZFTurbo
+
+Contribution:
+~ Created the weights for the MDX23C models.
+~ Trained the MDX23C models.
+~ Maintains an all-in-one command-line training and inference code for multiple SS networks.
+
+Resources:
+~ These models are available to use online. See link details below:
+~ https://mvsep.com
+~ Link: https://github.com/ZFTurbo/Music-Source-Separation-Training
+----------------------------------------------------------------------------------------------
+Name:
+lucidrains
+
+Contribution:
+~ BS-RoFormer & MelBand-Roformer Implementation
+
+Resources:
+~ Link: https://github.com/lucidrains/BS-RoFormer
+----------------------------------------------------------------------------------------------
+Name:
+starrytong
+
+Contribution:
+~ SCNet
+
+Resources:
+~ Link: https://github.com/starrytong/SCNet
+----------------------------------------------------------------------------------------------
+Name:
+Bas Curtiz
+
+Contribution:
+~ Conducted thorough testing and produced detailed tutorials on SDR evaluation.
+~ Implemented systematic SDR quality assessments.
+~ Authored Google Document detailing the optimal models for each genre.
+~ Authored Google Document capturing UVR frequency cutoffs and time-elapsed comparisons between GPU and CPU performances.
+~ Authored a Google Document consolidating best practices, tips, and tricks.
+
+Resources:
+~ SDR Per Genre Breakdown
+~ UVR Model Frequency Cutoff Chart
+~ Tips & Tricks
+~ Link: (See "Discord Resources Link" below)
+----------------------------------------------------------------------------------------------
+Name:
+deton24
+
+Contribution:
+~ SDR quality checks.
+~ Authored a Google Document that serves as an all-in-one guide to source separation.
+~ A big thank you for consistently helping address issues in the official UVR repo.
+
+Resources:
+~ All-in-One Source Separation Guide
+~ Link: (See "Discord Resources Link" below)
+----------------------------------------------------------------------------------------------
+Name:
+dca100fb8
+
+Contribution:
+~ Testing
+~ Bug reporting
+----------------------------------------------------------------------------------------------
+Name:
+becruily & jarredou
+
+Contribution:
+~ Phase Swapper Tool
+~ Suggestions
+----------------------------------------------------------------------------------------------
+Name:
+JusperLee
+
+Contribution:
+~ Apollo Restoration AI Tool
+~ Link: https://github.com/JusperLee/Apollo
+----------------------------------------------------------------------------------------------
+Name:
+Unwa
+
+Contribution:
+~ Roformer Models
+----------------------------------------------------------------------------------------------
+
+Discord Resources Link: https://discord.com/channels/708579735583588363/1153421553694953482
