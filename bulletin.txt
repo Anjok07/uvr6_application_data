@@ -10,6 +10,22 @@ Invite Link: https://discord.gg/KJ7jfPa5Qp
 
 Most Recent Changes:
 
+v6.0.2:
+~ Demucs models list all of their stems, htdemucs_6s and DrumSep included.
+~ SubRoformer models with a long filter install again.
+~ Align Inputs follows a movie copy of a song along the whole track.
+~ Roformer models show the right Overlap choices.
+~ The model list highlight follows the pointer and fades out softly.
+~ Help hints wait until the pointer rests on a control.
+~ A run that can't start shows an error box that says why.
+~ The banner rests the graphics card when its lines stand still or UVR is behind
+another program.
+~ Waveforms draw much faster.
+~ The splash screen keeps your theme after an update.
+~ Type the exact time for Set In and Set Out, and zoom into the range waveform.
+~ Added 10 new themes.
+~ MuScriptor shows in the Download Center, with how to get it.
+
 v6.0.1:
 ~ Fixed a crash in AutoMashup and Key & Tempo Match on some computers.
 ~ Fixed blue lines that could stay behind in the model list at 125% display scale.
