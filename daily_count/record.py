@@ -1,4 +1,4 @@
-"""UVR6's daily user count, written down once a day.
+"""UVR6's anonymous daily count, written down once a day.
 
 Each installed UVR6 (v6.0.3 and later) fetches one tiny file of the daily-count release of this
 repository once a day (uvr6/daily_count.py in UVR6). GitHub counts the downloads of every release
@@ -83,11 +83,13 @@ def write_history(rows: list[dict], path: str = HISTORY) -> None:
 
 def summary(rows: list[dict]) -> str:
     counted = [r for r in rows if r.get("total")]
-    lines = ["# UVR6 daily users", "",
-             "How many copies of UVR6 were opened each day (UTC), counted once a day per copy. "
-             "Nothing about the users is collected: each copy fetches one tiny file of the "
-             f"[daily-count release](https://github.com/{REPO}/releases/tag/{TAG}) once a day, and GitHub counts the downloads. "
-             "Copies that are offline, or have the count turned off in the Settings Guide, are not counted.", ""]
+    lines = ["# UVR6 anonymous daily count", "",
+             "How many copies of UVR6 were opened each day (UTC). Each copy counts once a day at most.", "",
+             "It's anonymous. Once a day, each copy fetches one tiny file of the "
+             f"[daily-count release](https://github.com/{REPO}/releases/tag/{TAG}), the same kind of request UVR6 makes "
+             "to check for updates, and GitHub counts the downloads. No ID and nothing about the person or their computer "
+             "is sent, so the count can't tell one copy from another or follow a copy from day to day. "
+             "Copies that are offline, or have the count turned off in the Settings Guide, aren't counted.", ""]
     if not counted:
         lines += ["The first day is counted after the second run of the job.", ""]
         return "\n".join(lines)
