@@ -1,0 +1,34 @@
+name: Daily user count
+
+# Once a day, shortly after midnight UTC: reads the download totals of the daily-count release and
+# writes down how much they grew (daily_count/record.py). Run it by hand from the Actions tab too.
+on:
+  schedule:
+    - cron: "15 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-count
+  cancel-in-progress: false
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write down the day that ended
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 daily_count/record.py
+      - name: Save it
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily_count/history.csv daily_count/README.md
+          git diff --cached --quiet || git commit -m "Daily user count"
+          git pull --rebase
+          git push
