@@ -3,12 +3,33 @@ Welcome to Ultimate Vocal Remover 6!
 
 Thank you for using UVR6, and for every report, test and kind message along the way.
 ----------------------------------------------------------------------------------------------
-Join the official Audio Separation Community on Discord!
-
-Invite Link: https://discord.gg/KJ7jfPa5Qp
-----------------------------------------------------------------------------------------------
 
 Most Recent Changes:
+
+v6.0.3:
+~ UVR6 is now on the Mac, for Apple Silicon and Intel.
+~ UVR now speaks Chinese (Simplified), Korean, Brazilian Portuguese and Japanese.
+~ You can install a language someone else made, under More Languages on the General page.
+~ New in the Download Center: Apollo, SpatialFormer, DrumSep 5 stem and Mel-Band
+Roformer Deux.
+~ UVR can run DeFormer, Meta's separator with 12 stems. The Download Center shows how to get it.
+~ The Download Center starts with a Recommended order, the best models first.
+~ The console shows about how long a run still takes, once it has a real number.
+~ On Windows, Check for Updates can download and install the new version for you.
+~ Delete models from the Installed Models page. They go to the Recycle Bin.
+~ Added Process Left and Right Separately. It's off by default.
+~ Scale Factor for the Phase Swapper, a Cutoff for Apollo Restore, and any cutoff you want to
+type for AudioSR.
+~ Fixed silent gaps in Apollo Restore with Overlap set to 0 or 1.
+~ Fixed display driver crashes and wrong seconds of sound with DirectML on older Radeon cards.
+~ Fixed models that couldn't be installed after UVR saved the wrong config for them.
+~ Fixed updates that could stop halfway when UVR is on the Desktop or in Documents.
+~ More community models install.
+~ A daily count, just so I can get an idea of how many people use UVR each day.
+~ The Help topic UVR Runs Entirely on Your Computer now names everything UVR does online.
+~ Long Settings pages end softly where more rows wait.
+~ Anjok07 on the Credits page links to the UVR repository.
+~ Resources has a note under MVSep and X-Minus that they aren't run by Anjok07.
 
 v6.0.2:
 ~ Demucs models list all of their stems, htdemucs_6s and DrumSep included.
@@ -37,6 +58,15 @@ everything needed to look into a problem. Nothing is sent by UVR.
 v6.0.0:
 ~ The first release of UVR6 for Windows, rebuilt from the ground up.
 
+Your privacy:
+
+~ Your audio never leaves your computer.
+~ UVR goes online only for the connection check, this bulletin, the update check, model
+information, the Download Center and updates you ask for, and one daily count.
+~ Nothing about you, your files or your computer is sent.
+~ Count this copy on the General page turns the count off.
+~ The full list is in the README on GitHub.
+
 Found a problem?
 
 ~ Open Settings, go to General and press Save Logs for Support.
@@ -45,92 +75,10 @@ Found a problem?
 
 Resources & Additional Credits:
 
-----------------------------------------------------------------------------------------------
-Name:
-ZFTurbo
-
-Contribution:
-~ Created the weights for the MDX23C models.
-~ Trained the MDX23C models.
-~ Maintains an all-in-one command-line training and inference code for multiple SS networks.
-
-Resources:
-~ These models are available to use online. See link details below:
-~ https://mvsep.com
-~ Link: https://github.com/ZFTurbo/Music-Source-Separation-Training
-----------------------------------------------------------------------------------------------
-Name:
-lucidrains
-
-Contribution:
-~ BS-RoFormer & MelBand-Roformer Implementation
-
-Resources:
-~ Link: https://github.com/lucidrains/BS-RoFormer
-----------------------------------------------------------------------------------------------
-Name:
-starrytong
-
-Contribution:
-~ SCNet
-
-Resources:
-~ Link: https://github.com/starrytong/SCNet
-----------------------------------------------------------------------------------------------
-Name:
-Bas Curtiz
-
-Contribution:
-~ Conducted thorough testing and produced detailed tutorials on SDR evaluation.
-~ Implemented systematic SDR quality assessments.
-~ Authored Google Document detailing the optimal models for each genre.
-~ Authored Google Document capturing UVR frequency cutoffs and time-elapsed comparisons between GPU and CPU performances.
-~ Authored a Google Document consolidating best practices, tips, and tricks.
-
-Resources:
-~ SDR Per Genre Breakdown
-~ UVR Model Frequency Cutoff Chart
-~ Tips & Tricks
-~ Link: (See "Discord Resources Link" below)
-----------------------------------------------------------------------------------------------
-Name:
-deton24
-
-Contribution:
-~ SDR quality checks.
-~ Authored a Google Document that serves as an all-in-one guide to source separation.
-~ A big thank you for consistently helping address issues in the official UVR repo.
-
-Resources:
-~ All-in-One Source Separation Guide
-~ Link: (See "Discord Resources Link" below)
-----------------------------------------------------------------------------------------------
-Name:
-dca100fb8
-
-Contribution:
-~ Testing
-~ Bug reporting
-----------------------------------------------------------------------------------------------
-Name:
-becruily & jarredou
-
-Contribution:
-~ Phase Swapper Tool
-~ Suggestions
-----------------------------------------------------------------------------------------------
-Name:
-JusperLee
-
-Contribution:
-~ Apollo Restoration AI Tool
-~ Link: https://github.com/JusperLee/Apollo
-----------------------------------------------------------------------------------------------
-Name:
-Unwa
-
-Contribution:
-~ Roformer Models
-----------------------------------------------------------------------------------------------
-
-Discord Resources Link: https://discord.com/channels/708579735583588363/1153421553694953482
+~ Join the official Audio Separation Community on Discord: https://discord.gg/KJ7jfPa5Qp
+~ isling, dca100fb8 and many others for beta testing and bug reports.
+~ becruily and jarredou for the Phase Swapper and their suggestions.
+~ Everyone whose networks, models and code UVR uses is credited in the application.
+  Open Help and go to Credits.
+~ Guides, model charts and tips from deton24, Bas Curtiz and the community:
+  https://discord.com/channels/708579735583588363/1153421553694953482
