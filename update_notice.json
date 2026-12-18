@@ -1,5 +1,5 @@
 {
-"windows": {"version": "v6.0.3", "page": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3", "message": "", "patch_from": "v6.0.0", "patches": {"cu126": {"url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_patch.exe", "sha256": "ab79a05f5709ea8bf3f40351e3e20ac200ddd547933fc5188cf1cf571cf31d10", "size": 126631718}, "cu128": {"url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_RTX50_patch.exe", "sha256": "093d391541e58c7ab1e2ad7bcc9af59b3d78166746572dd5f9bb53c2cca3273e", "size": 126630289}, "amd": {"url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_AMD_patch.exe", "sha256": "5cf617b969b6847027fa0062f78f2d93525c2e3dd3828c4e8ded9068da7c230e", "size": 126680997}, "directml": {"url": "https://github.com/Anjok07/ultimatevocalremovergui/releases/download/v6.0.3/UVR_v6.0.3_DirectML_patch.exe", "sha256": "9d2e7aae959b2945fa829e1e2e37ea0f217a768a0cad9c6e9175db63bf9b508b", "size": 115665103}}},
+"windows": {"version": "v6.0.3", "page": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3", "message": ""},
 "mac": {"version": "v6.0.3", "page": "https://github.com/Anjok07/ultimatevocalremovergui/releases/tag/v6.0.3", "message": ""},
 "linux": {"version": "v6.0.0"}
 }
