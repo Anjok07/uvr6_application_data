@@ -24,11 +24,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 daily_count/record.py
+      - name: Write down the downloads
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 daily_count/downloads.py
       - name: Save it
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add daily_count/history.csv daily_count/README.md
+          git add daily_count
           git diff --cached --quiet || git commit -m "Anonymous daily count"
           git pull --rebase
           git push
