@@ -362,3 +362,32 @@ date,days,line,version,edition,kind,downloads
 2026-12-28,1,UVR6,v6.0.3,RTX 50,patch,237
 2026-12-28,1,UVR6,v6.0.3,Regular,full,8436
 2026-12-28,1,UVR6,v6.0.3,Regular,patch,568
+2026-12-29,1,UVR5,v5.3.0,Regular,patch,2
+2026-12-29,1,UVR5,v5.4.0,Regular,patch,1
+2026-12-29,1,UVR5,v5.5.0,Mac (Apple Silicon),full,2
+2026-12-29,1,UVR5,v5.5.0,Mac (Intel),full,5
+2026-12-29,1,UVR5,v5.5.0,Regular,full,21
+2026-12-29,1,UVR5,v5.6,DirectML,full,2
+2026-12-29,1,UVR5,v5.6,Mac (Apple Silicon),full,125
+2026-12-29,1,UVR5,v5.6,Mac (Intel),full,48
+2026-12-29,1,UVR5,v5.6,Regular,full,645
+2026-12-29,1,UVR5,v5.6,Regular,patch,21
+2026-12-29,1,UVR6,v6.0.0,RTX 50,full,1
+2026-12-29,1,UVR6,v6.0.0,Regular,full,8
+2026-12-29,1,UVR6,v6.0.1,Regular,full,4
+2026-12-29,1,UVR6,v6.0.2,AMD,full,1
+2026-12-29,1,UVR6,v6.0.2,AMD,patch,1
+2026-12-29,1,UVR6,v6.0.2,DirectML,full,1
+2026-12-29,1,UVR6,v6.0.2,RTX 50,full,1
+2026-12-29,1,UVR6,v6.0.2,RTX 50,patch,1
+2026-12-29,1,UVR6,v6.0.2,Regular,full,13
+2026-12-29,1,UVR6,v6.0.3,AMD,full,546
+2026-12-29,1,UVR6,v6.0.3,AMD,patch,152
+2026-12-29,1,UVR6,v6.0.3,DirectML,full,1037
+2026-12-29,1,UVR6,v6.0.3,DirectML,patch,205
+2026-12-29,1,UVR6,v6.0.3,Mac (Apple Silicon),full,1217
+2026-12-29,1,UVR6,v6.0.3,Mac (Intel),full,382
+2026-12-29,1,UVR6,v6.0.3,RTX 50,full,1048
+2026-12-29,1,UVR6,v6.0.3,RTX 50,patch,259
+2026-12-29,1,UVR6,v6.0.3,Regular,full,6972
+2026-12-29,1,UVR6,v6.0.3,Regular,patch,622
