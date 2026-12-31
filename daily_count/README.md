@@ -4,19 +4,20 @@ How many copies of UVR6 were opened each day (UTC). Each copy counts once a day 
 
 It's anonymous. Once a day, each copy fetches one tiny file of the [daily-count release](https://github.com/Anjok07/uvr6_application_data/releases/tag/daily-count), the same kind of request UVR6 makes to check for updates, and GitHub counts the downloads. No ID and nothing about the person or their computer is sent, so the count can't tell one copy from another or follow a copy from day to day. Copies that are offline, or have the count turned off in the Settings Guide, aren't counted.
 
-**Last day:** 6,478  
-**Average of the last 7 days:** 5,964
+**Last day:** 6,952  
+**Average of the last 7 days:** 6,168
 
 ```mermaid
 xychart-beta
     title "Copies of UVR6 opened per day"
-    x-axis ["12-15", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25", "12-26", "12-27", "12-28", "12-29"]
+    x-axis ["12-15", "12-16", "12-17", "12-18", "12-19", "12-20", "12-21", "12-22", "12-23", "12-24", "12-25", "12-26", "12-27", "12-28", "12-29", "12-30"]
     y-axis "Copies"
-    line [2, 2, 77, 2338, 3898, 4635, 5203, 5079, 5525, 5317, 5343, 6001, 6388, 6694, 6478]
+    line [2, 2, 77, 2338, 3898, 4635, 5203, 5079, 5525, 5317, 5343, 6001, 6388, 6694, 6478, 6952]
 ```
 
 | Day (UTC) | Windows | Mac | Linux | All |
 |---|---:|---:|---:|---:|
+| 2026-12-30 | 5,255 | 1,608 | 89 | 6,952 |
 | 2026-12-29 | 4,942 | 1,471 | 65 | 6,478 |
 | 2026-12-28 | 5,055 | 1,573 | 66 | 6,694 |
 | 2026-12-27 | 4,897 | 1,484 | 7 | 6,388 |
